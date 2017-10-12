@@ -8,3 +8,5 @@
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-5.png)
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-6.png)
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-7.png)
+![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-8.png)
+![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-9.png)
