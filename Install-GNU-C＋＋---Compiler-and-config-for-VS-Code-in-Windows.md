@@ -13,3 +13,6 @@
 
 # Install C/C++ extension for VSCode
 ![](https://github.com/openhoangnc/resource/blob/master/VSCode-install-C-CPP-extension.png)
+
+If you see any green squiggle in an #include statement, follow instruction at [Cpp IntelliSense](https://code.visualstudio.com/docs/languages/cpp#_intellisense)
+![](https://github.com/openhoangnc/resource/blob/master/Cpp-include-issue.png)
