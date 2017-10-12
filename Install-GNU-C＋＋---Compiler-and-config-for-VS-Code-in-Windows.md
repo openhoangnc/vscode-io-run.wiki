@@ -1,5 +1,5 @@
 # Install MinGW
-1. Download mingw-get-setup.exe from <a href="https://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download" target="_blank">MinGW project in sourceforge.net</a>
+1. Download mingw-get-setup.exe from <a target="_blank" href="https://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download">MinGW project in sourceforge.net</a>
 2. Run downloaded mingw-get-setup.exe and follow the steps below
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-1.png)
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-2.png)
