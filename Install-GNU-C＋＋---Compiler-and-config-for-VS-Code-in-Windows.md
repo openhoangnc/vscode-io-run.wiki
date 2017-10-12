@@ -10,3 +10,6 @@
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-7.png)
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-8.png)
 ![](https://github.com/openhoangnc/resource/blob/master/MinGW-install-9.png)
+
+# Install C/C++ extension for VSCode
+![](https://github.com/openhoangnc/resource/blob/master/VSCode-install-C-CPP-extension.png)
